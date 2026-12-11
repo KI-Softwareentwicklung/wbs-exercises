@@ -1,0 +1,25 @@
+.main--header {
+    max-height: 700px;
+    overflow: hidden;
+
+}
+.main--header .menu--items {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+.main--header .img {
+    width: 100%;
+    height: auto;
+}
+
+
+.gallery {
+
+}
+.gallery .images--container {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
